@@ -1,1 +1,1 @@
-# B-i-TH7-l-p-No3.TH2
+# TH7, lop NO3.TH2
